@@ -1,0 +1,6 @@
+# Dependencies / build
+/vendor/
+
+# Editor / OS
+.idea/
+.DS_Store
